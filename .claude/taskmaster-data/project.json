@@ -1,0 +1,44 @@
+{
+  "project": {
+    "name": "RaccoonAI Text-to-Agent MVP",
+    "code": "raccoon-t2a-mvp",
+    "description": "對話式 AI Agent 建置功能 - 黑客松完整功能驗證版本",
+    "type": "AI/ML + SaaS Web Application",
+    "language": "TypeScript",
+    "framework": "Next.js 14",
+    "status": "in_development",
+    "created_at": "2026-01-28T02:15:00Z",
+    "target_release": "2026-01-29"
+  },
+  "taskmaster": {
+    "version": "3.0",
+    "mode": "LOW",
+    "hub_strategy": "parallel-optimized",
+    "documentation_driven": true
+  },
+  "templates_loaded": [
+    "02_project_brief_and_prd.md",
+    "05_architecture_and_design_document.md",
+    "06_api_design_specification.md",
+    "07_module_specification_and_tests.md",
+    "08_project_structure_guide.md",
+    "12_frontend_architecture_specification.md",
+    "17_frontend_information_architecture_template.md"
+  ],
+  "tech_stack": {
+    "frontend": ["Next.js 14", "React 18", "TypeScript", "TailwindCSS", "shadcn/ui", "Pencil.dev (.pen)"],
+    "design": ["Pencil.dev MCP", ".pen files for visual UI design"],
+    "backend": ["Next.js API Routes", "Prisma"],
+    "ai": ["OpenAI GPT-4", "OpenAI Embeddings"],
+    "database": ["Supabase pgvector", "PostgreSQL"],
+    "deployment": ["Vercel"],
+    "testing": ["Jest", "React Testing Library", "Playwright"]
+  },
+  "success_metrics": {
+    "completion_rate": ">=80%",
+    "build_time": "<=15 min",
+    "preview_latency": "<500ms",
+    "agent_availability": "100%",
+    "demo_nps": ">=7.0"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "wbs": {
+    "project": "RaccoonAI Text-to-Agent MVP",
+    "created_at": "2026-01-28T02:15:00Z",
+    "updated_at": "2026-01-28T05:20:00Z",
+    "total_phases": 5,
+    "total_tasks": 29
+  },
+  "phases": [
+    {
+      "id": "phase-1",
+      "name": "Phase 1: 專案設置與基礎架構",
+      "status": "completed",
+      "tasks": [
+        {
+          "id": "T001",
+          "subject": "建立 Next.js 14 專案結構",
+          "status": "completed",
+          "priority": "P0",
+          "description": "初始化 Next.js 14 專案，設定 TypeScript、TailwindCSS、shadcn/ui",
+          "completed_at": "2026-01-28T03:45:00Z"
+        },
+        {
+          "id": "T002",
+          "subject": "設定開發環境與相依套件",
+          "status": "completed",
+          "priority": "P0",
+          "description": "安裝並配置 OpenAI SDK、Prisma、Supabase client 等核心套件",
+          "completed_at": "2026-01-28T03:50:00Z"
+        },
+        {
+          "id": "T003",
+          "subject": "建立資料庫 Schema 與 Prisma 模型",
+          "status": "completed",
+          "priority": "P0",
+          "description": "設計 Agent、Knowledge、Script 等核心資料模型",
+          "completed_at": "2026-01-28T03:55:00Z"
+        },
+        {
+          "id": "T004",
+          "subject": "設定環境變數與配置檔",
+          "status": "completed",
+          "priority": "P0",
+          "description": "建立 .env.example，配置 API keys 和服務連接",
+          "completed_at": "2026-01-28T04:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "name": "Phase 2: 對話引擎與核心 API",
+      "status": "completed",
+      "tasks": [
+        {
+          "id": "T005",
+          "subject": "實作對話引擎核心模組",
+          "status": "completed",
+          "priority": "P0",
+          "description": "建立 ConversationEngine 類別，處理意圖識別、實體抽取、狀態轉換",
+          "completed_at": "2026-01-28T04:10:00Z"
+        },
+        {
+          "id": "T006",
+          "subject": "實作 LLM 服務整合層",
+          "status": "completed",
+          "priority": "P0",
+          "description": "封裝 OpenAI API 呼叫，實作 prompt engineering 和回應解析",
+          "completed_at": "2026-01-28T04:15:00Z"
+        },
+        {
+          "id": "T007",
+          "subject": "建立 Session 管理 API",
+          "status": "completed",
+          "priority": "P0",
+          "description": "實作 /api/v1/builder/session 端點，處理對話狀態管理",
+          "completed_at": "2026-01-28T04:20:00Z"
+        },
+        {
+          "id": "T008",
+          "subject": "建立對話處理 API",
+          "status": "completed",
+          "priority": "P0",
+          "description": "實作 /api/v1/builder/conversation 端點，處理用戶對話輸入",
+          "completed_at": "2026-01-28T04:20:00Z"
+        },
+        {
+          "id": "T009",
+          "subject": "實作 Agent 建置 API",
+          "status": "completed",
+          "priority": "P0",
+          "description": "實作 /api/v1/builder/build 端點，執行 Agent 實際建立",
+          "completed_at": "2026-01-28T04:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "name": "Phase 3: 前端 UI 開發 (Pencil.dev)",
+      "status": "completed",
+      "note": "使用 Pencil.dev MCP 工具和 .pen 檔案進行可視化 UI 設計與程式碼生成",
+      "tasks": [
+        {
+          "id": "T010",
+          "subject": "建立 Pencil.dev 設計系統",
+          "status": "completed",
+          "priority": "P0",
+          "description": "在 Pencil.dev 中建立專案 Design System，定義色彩、字體、間距等基礎變數，建立可重用組件庫",
+          "completed_at": "2026-01-28T04:30:00Z"
+        },
+        {
+          "id": "T011",
+          "subject": "設計主要頁面佈局 (.pen)",
+          "status": "completed",
+          "priority": "P0",
+          "description": "使用 Pencil.dev 設計 60/40 雙欄佈局（對話區/預覽區），含 Header 和進度條，輸出 .pen 設計檔",
+          "completed_at": "2026-01-28T04:30:00Z"
+        },
+        {
+          "id": "T012",
+          "subject": "設計對話介面組件 (.pen)",
+          "status": "completed",
+          "priority": "P0",
+          "description": "使用 Pencil.dev 設計 ChatInterface、MessageBubble、QuickReplies、TypingIndicator 等組件",
+          "completed_at": "2026-01-28T04:30:00Z"
+        },
+        {
+          "id": "T013",
+          "subject": "設計設定預覽面板 (.pen)",
+          "status": "completed",
+          "priority": "P0",
+          "description": "使用 Pencil.dev 設計 PreviewPanel、SettingCard、AgentPreview、StepProgress 等組件",
+          "completed_at": "2026-01-28T04:30:00Z"
+        },
+        {
+          "id": "T014",
+          "subject": "設計檔案上傳與表單組件 (.pen)",
+          "status": "completed",
+          "priority": "P0",
+          "description": "使用 Pencil.dev 設計 FileUploader（拖曳區、進度條）、表單輸入、按鈕等互動組件",
+          "completed_at": "2026-01-28T04:30:00Z"
+        },
+        {
+          "id": "T015",
+          "subject": "從 .pen 生成 React 組件程式碼",
+          "status": "completed",
+          "priority": "P0",
+          "description": "使用 Pencil MCP 的 code 指南，將 .pen 設計檔轉換為 Next.js/React + TailwindCSS 組件程式碼",
+          "completed_at": "2026-01-28T04:45:00Z"
+        },
+        {
+          "id": "T016",
+          "subject": "實作對話狀態管理",
+          "status": "completed",
+          "priority": "P0",
+          "description": "使用 Zustand 實作對話狀態、Agent 配置、建置進度的全域狀態管理",
+          "completed_at": "2026-01-28T04:45:00Z"
+        },
+        {
+          "id": "T017",
+          "subject": "整合 UI 組件與 API",
+          "status": "completed",
+          "priority": "P0",
+          "description": "將生成的 UI 組件與後端 API 整合，實作 Step 1-5 完整對話流程互動",
+          "completed_at": "2026-01-28T04:45:00Z"
+        },
+        {
+          "id": "T018-UI",
+          "subject": "UI 視覺驗證與調整",
+          "status": "completed",
+          "priority": "P1",
+          "description": "使用 Pencil MCP get_screenshot 驗證 UI 視覺效果，進行必要的設計調整和優化",
+          "completed_at": "2026-01-28T04:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "name": "Phase 4: 知識庫與腳本功能",
+      "status": "completed",
+      "tasks": [
+        {
+          "id": "T019",
+          "subject": "實作檔案解析服務",
+          "status": "completed",
+          "priority": "P0",
+          "description": "支援 PDF/CSV/TXT/DOCX 檔案解析，擷取 FAQ 內容",
+          "completed_at": "2026-01-28T05:00:00Z"
+        },
+        {
+          "id": "T020",
+          "subject": "實作向量儲存與檢索",
+          "status": "completed",
+          "priority": "P0",
+          "description": "整合 Supabase pgvector，實作知識向量化和相似度檢索",
+          "completed_at": "2026-01-28T05:10:00Z"
+        },
+        {
+          "id": "T021",
+          "subject": "實作腳本執行引擎",
+          "status": "completed",
+          "priority": "P1",
+          "description": "建立 ScriptEngine 處理條件分支和變數替換",
+          "completed_at": "2026-01-28T05:15:00Z"
+        },
+        {
+          "id": "T022",
+          "subject": "實作 Agent 對話服務",
+          "status": "completed",
+          "priority": "P0",
+          "description": "整合知識庫、腳本和 LLM 的完整對話回覆服務",
+          "completed_at": "2026-01-28T05:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "phase-5",
+      "name": "Phase 5: 測試與部署",
+      "status": "in_progress",
+      "tasks": [
+        {
+          "id": "T023",
+          "subject": "實作 Agent 測試對話功能",
+          "status": "completed",
+          "priority": "P0",
+          "description": "建立測試對話視窗，可與建立的 Agent 進行真實對話",
+          "completed_at": "2026-01-28T05:30:00Z"
+        },
+        {
+          "id": "T024",
+          "subject": "實作 Web Widget 嵌入碼產生",
+          "status": "pending",
+          "priority": "P1",
+          "description": "產生可運作的 script 嵌入碼，支援自訂樣式"
+        },
+        {
+          "id": "T025",
+          "subject": "撰寫核心功能單元測試",
+          "status": "pending",
+          "priority": "P1",
+          "description": "對話引擎、檔案解析、API 端點的單元測試"
+        },
+        {
+          "id": "T026",
+          "subject": "執行端到端流程測試",
+          "status": "pending",
+          "priority": "P0",
+          "description": "完整 Step 1-5 流程的端到端驗證"
+        },
+        {
+          "id": "T027",
+          "subject": "效能優化與調校",
+          "status": "pending",
+          "priority": "P1",
+          "description": "確保預覽更新 <500ms，API 回應 <2s"
+        },
+        {
+          "id": "T028",
+          "subject": "部署到 Vercel",
+          "status": "pending",
+          "priority": "P0",
+          "description": "設定 Vercel 專案，配置環境變數，完成部署"
+        },
+        {
+          "id": "T029",
+          "subject": "準備 Demo 腳本與展示",
+          "status": "pending",
+          "priority": "P0",
+          "description": "撰寫 Demo 流程腳本，準備展示用測試資料"
+        }
+      ]
+    }
+  ]
+}
